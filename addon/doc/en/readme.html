@@ -7,53 +7,59 @@
 <title>Voice Profiles 1.0.0</title>
 </head>
 <body>
-<h1>VoiceToggle</h1>
+<h1>Voice Profiles</h1>
 <h2>Introduction</h2>
-<p>The VoiceToggle add-on for NVDA screen reader allows you to preconfigure an arbitrary number of voices in its settings , so that you can later quickly switch between those voices in circle anytime in forward direction using the simple NVDA + Control + L keyboard shortcut, or in the reverse direction using NVDA + Control + Shift + L. Alternatively, a preconfigured voice can also be selected and switched to from a list using the NVDA + Alt + V shortcut.</p>
-<h2>Example usage</h2>
-<p>Let's say you speak English and French, then you can add two voices in the VoiceToggle settings as described below, one with English and the other with French pronunciation. Anytime later you can switch between those two voices using only the NVDA + Control + L simple and comfortable keyboard shortcut instead of messing with the NVDA synth settings ring, NVDA synthesizer selection dialog, or with the speech category of the NVDA settings dialog.</p>
-<h2>Configuring the voices</h2>
-<p>The voices to switch between using VoiceToggle can be preconfigured in the VoiceToggle settings by following these steps:</p>
+<p>The Voice Profiles add-on for NVDA screen reader allows you to configure various voice profiles in its settings so that you can later quickly and easily switch between those profiles anytime either in forward or backward direction, or using the voice profile selection dialog.</p>
+<p>This add-on comes handy for example in case you need to easily switch between voices in different languages, or between voices for ordinary work and long reading where you might want to configure two or more profiles each with different voice or speech rate.</p>
+<h2>Configuring voice profiles</h2>
+<p>The voice profiles to easily switch between can be preconfigured in the Voice Profiles add-on settings by following these steps:</p>
 <ol>
-<li>PressNVDA + N to open the NVDA menu.</li>
+<li>Press NVDA + N to open the NVDA menu.</li>
 <li>Choose the "Preferences" submenu.</li>
 <li>Choose the "Settings" menu item.</li>
-<li>Navigate to the "VoiceToggle" category. The VoiceToggle property page opens, and the voices list will be populated with only the current voice.</li>
-<li>TO add another voice to the list, open the dialog for adding a new voice using the "Add voice" button.</li>
-<li>Using the first combo box, Select the desired synthesizer first, then using the second combo box, select the synthesizer's desired voice which you want to add, and press the "Add" button. The just added voice will appear in the voices list after the currently selected item in the list.</li>
+<li>Navigate to the "Voice Profiles" category. The Voice Profiles property page opens, and the voice profiles list will be populated only with the single voice profile for the current synthesizer and voice.</li>
+<li>TO add another voice profile to the list, open the dialog for adding a new voice profile using the "Add" button.</li>
+<li>Using the first combo box, Select the desired synthesizer first, then using the second combo box, select the synthesizer's desired voice which you want to set for the new voice profile.</li>
+<li>Navigate to the "Profile name" edit field and type the desired name. By default, the edit field will be populated with the name determined by the selected synthesizer and voice from the previous step. The profile name you set here will be announced when switching to that profile.</li>
+<li>Navigate to the "Add" button and activate it. The just added voice profile will appear in the voice profiles list after the currently selected item in the list.</li>
 <li>Don't forgot to save the settings just made by pressing the "OK" or "Apply" button at the end of the NVDA settings dialog.</li>
 </ol>
+<p>If you want to edit an existing voice profile, such as change its synthesizer, voice or name, first select the voice profile in the list in the Voice Profile settings and then use the "Edit" button. The button opens a dialog analogous to that one for adding a new voice profile which has been described above.</p>
+<h2>Switching to next or previous voice profile using shortcuts</h2>
+<p>Let's say you speak English and French, then you can add two voice profiles in the Voice Profiles settings as described in the previous section, one using an English and the other using a French voice. Anytime later you can switch between those two voice profiles using only the NVDA + Control + L simple and comfortable keyboard shortcut instead of messing with the NVDA synth settings ring or the NVDA synthesizer selection dialog. If you configure mor than two voice profiles, you can also leverage the keyboard shortcut NVDA + Control + Shift + L for switching to the previous voice profile.</p>
+<h2>Selecting voice profile using dialog</h2>
+<p>Especially in case you have configured mor than two voice profiles, you can take advantage of the voice profile selection dialog which can be invoked anytime using the NVDA + Alt + V keyboard shortcut. In the dialog, use the Down and Up arrow keys to select the desired voice profile from the list and switch to it using the Enter key.</p>
 <h2>Other settings</h2>
-<p>You can control whether changes of the current voice using the synth settings ring, select synthesizer dialog, or via the speech category of the NVDA settings dialog also accordingly update the voices configured in the VoiceToggle settings. This can be controlled in the VoiceToggle settings using the "Update voice when NVDA's own speech settings change" checkbox.</p>
-<h2>Remembering voices for individual applications</h2>
-<p>Let's say you want to browse the web in English, but want to make notes and all other work in French. Then you can have last used voice remembered in certain applications. For example, when you switch to Google Chrome, the voice automatically switches to the last used voice in that application, perhaps English. Then when you go back to another application, for example to Microsoft Word to make notes in French, the voice switches back to that default French voice. This is enabled thanks to the NVDA configuration profiles feature.</p>
-<p>TO configure certain application so that it remembers the last used voice, follow these steps:</p>
+<p>You can control whether changes of the current voice using the synth settings ring, select synthesizer dialog, or via the speech category of the NVDA settings dialog also accordingly update the voice set for the current voice profile. This can be controlled in the Voice Profiles settings using the "Update voice when NVDA's own speech settings change" checkbox.</p>
+<h2>Remembering voice profiles for individual applications</h2>
+<p>Let's say you want to browse the web in English, but want to make notes and all other work in French. Then you can have last used voice profile remembered in certain applications. For example, when you switch to Google Chrome, the voice profile automatically switches to the last used voice profile in that application, perhaps configured to use the English voice. Then when you go back to another application, for example to Microsoft Word to make notes in French, the voice profile automatically switches back to the default voice profile configured to use the French voice. This is enabled thanks to the NVDA configuration profiles feature.</p>
+<p>TO configure certain application so that it remembers the last used voice profile, follow these steps:</p>
 <ol>
 <li>Switch to that application, for example to Google Chrome.</li>
-<li>PressNVDA + N to open the NVDA menu.</li>
+<li>Press NVDA + N to open the NVDA menu.</li>
 <li>Choose the "Configuration profiles" menu item.</li>
 <li>Press the "New" button.</li>
-<li>"Navigate to the radio button labelled as "Manual activation" under the "Use this profile for" grouping, and switch it to "Current application" using the Down arrow key.</li>
+<li>Navigate to the radio button labelled as "Manual activation" under the "Use this profile for" grouping, and switch it to "Current application" using the Down arrow key.</li>
 <li>Confirm the creation of a new configuration profile using the "OK" button.</li>
 </ol>
-<h2>Changing the voice toggle shortcuts</h2>
-<p>The default NVDA + Control + L and NVDA + Control + Shift + L keyboard shortcuts for switching to the next or previous voice, respectively, as well as NVDA + Alt + V for showing the list of configured voices can be changed to another shortcuts using the "Input gestures" dialog as follows:</p>
+<h2>Changing Voice Profiles add-on shortcuts</h2>
+<p>The default NVDA + Control + L and NVDA + Control + Shift + L keyboard shortcuts for switching to the next or previous voice profile, respectively, as well as NVDA + Alt + V for showing the voice profiles selection dialog can be changed to another shortcuts using the "Input gestures" dialog as follows:</p>
 <ol>
-<li>PressNVDA + N to open the NVDA menu.</li>
+<li>Press NVDA + N to open the NVDA menu.</li>
 <li>Choose the "Preferences" submenu.</li>
 <li>Choose the "Input gestures" menu item.</li>
-<li>Type "voice" into the "Filter by" edit field.</li>
-<li>In the tree, under the "Miscellaneous" category, navigate to the "Switches to the next voice", "Switches to the previous voice" or "Shows the Select a voice dialog" item depending on which shortcut you want to change.</li>
+<li>Type "voice profile" into the "Filter by" edit field.</li>
+<li>In the tree, under the "Miscellaneous" category, navigate to the "Switches to the next voice profile", "Switches to the previous voice profile" or "Shows the dialog for selecting a voice profile" item depending on which shortcut you want to change.</li>
 <li>Activate the "Add" button, then press the desired keyboard shortcut, and confirm with Enter.</li>
 <li>Confirm the change using the "OK" button.</li>
 </ol>
 <h2>Download</h2>
-<p>VoiceToggle for NVDA is available through NVDA Add-on Store, or can be <a href="https://files.adamsamec.cz/apps/nvda/VoiceToggle.nvda-addon">downloaded here</a>.</p>
+<p>The Voice Profiles for NVDA add-on is available through NVDA Add-on Store, or can be <a href="https://files.adamsamec.cz/apps/nvda/VoiceProfiles.nvda-addon">downloaded here</a>.</p>
 <h2>Changelog</h2>
-<p><a href="https://github.com/adamsamec/VoiceToggle/blob/main/Changelog.md">The VoiceToggle changelog can be viewed here</a>.</p>
+<p><a href="https://github.com/adamsamec/VoiceProfiles/blob/main/Changelog.md">The Voice Profiles changelog can be viewed here</a>.</p>
 <h2>Contact and feedback</h2>
-<p>If you have suggestions for VoiceToggle improvement, problems with its functionality or other comments, you can drop me an email to <a href="mailto:adam.samec@gmail.com">adam.samec@gmail.com</a></p>
+<p>If you have suggestions for the Voice Profiles add-on improvement, problems with its functionality, would like to provide a translation or have other comments, you can drop me an email to <a href="mailto:adam.samec@gmail.com">adam.samec@gmail.com</a></p>
 <h2>License</h2>
-<p>VoiceToggle is available under the GNU General Public License version 2.0.</p>
+<p>The Voice Profiles add-on is available under the GNU General Public License version 2.0.</p>
 </body>
 </html>

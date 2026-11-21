@@ -54,10 +54,14 @@ The default NVDA + Control + L and NVDA + Control + Shift + L keyboard shortcuts
 1. Press NVDA + N to open the NVDA menu.
 2. Choose the "Preferences" submenu.
 3. Choose the "Input gestures" menu item.
-4. Type "voice" into the "Filter by" edit field.
+4. Type "voice profile" into the "Filter by" edit field.
 5. In the tree, under the "Miscellaneous" category, navigate to the "Switches to the next voice profile", "Switches to the previous voice profile" or "Shows the dialog for selecting a voice profile" item depending on which shortcut you want to change.
 6. Activate the "Add" button, then press the desired keyboard shortcut, and confirm with Enter.
 7. Confirm the change using the "OK" button.
+
+## Download
+
+The Voice Profiles for NVDA add-on is available through NVDA Add-on Store, or can be [downloaded here][Voice Profiles download].
 
 ## Changelog
 
@@ -67,12 +71,9 @@ The default NVDA + Control + L and NVDA + Control + Shift + L keyboard shortcuts
 
 If you have suggestions for the Voice Profiles add-on improvement, problems with its functionality, would like to provide a translation or have other comments, you can drop me an email to [adam.samec@gmail.com](mailto:adam.samec@gmail.com)
 
-You can also use the features of the [Voice Profiles add-on repository on GitHub][GitHub], for example its [issue reporting functionality][GitHub issues].
-
 ## License
 
 The Voice Profiles add-on is available under the GNU General Public License version 2.0.
 
+[Voice Profiles download]: https://files.adamsamec.cz/apps/nvda/VoiceProfiles.nvda-addon
 [changelog]: https://github.com/adamsamec/VoiceProfiles/blob/main/Changelog.md
-[GitHub]: https://github.com/adamsamec/VoiceProfiles
-[GitHub issues]: https://github.com/adamsamec/VoiceProfiles/issues
