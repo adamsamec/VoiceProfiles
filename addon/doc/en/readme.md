@@ -24,7 +24,7 @@ If you want to edit an existing voice profile, such as change its synthesizer, v
 
 ## Switching to next or previous voice profile using shortcuts
 
-Let's say you speak English and French, then you can add two voice profiles in the Voice Profiles settings as described in the previous section, one using an English and the other using a French voice. Anytime later you can switch between those two voice profiles using only the NVDA + Control + L simple and comfortable keyboard shortcut instead of messing with the NVDA synth settings ring or the NVDA synthesizer selection dialog. If you configure mor than two voice profiles, you can also leverage the keyboard shortcut NVDA + Control + Shift + L for switching to the previous voice profile.
+Let's say you speak English and French, then you can add two voice profiles in the Voice Profiles settings as described in the previous section, one using an English and the other using a French voice. Anytime later you can switch between those two voice profiles using only the NVDA + Alt + P simple and comfortable keyboard shortcut instead of messing with the NVDA synth settings ring or the NVDA synthesizer selection dialog. If you configure mor than two voice profiles, you can also leverage the keyboard shortcut NVDA + Alt + Shift + P for switching to the previous voice profile.
 
 ## Selecting voice profile using dialog
 
@@ -49,13 +49,13 @@ TO configure certain application so that it remembers the last used voice profil
 
 ## Changing Voice Profiles add-on shortcuts
 
-The default NVDA + Control + L and NVDA + Control + Shift + L keyboard shortcuts for switching to the next or previous voice profile, respectively, as well as NVDA + Alt + V for showing the voice profiles selection dialog can be changed to another shortcuts using the "Input gestures" dialog as follows:
+The default NVDA + Alt + P and NVDA + Alt + Shift + P keyboard shortcuts for switching to the next or previous voice profile, respectively, as well as NVDA + Alt + V for showing the voice profiles selection dialog can be changed to another shortcuts using the "Input gestures" dialog as follows:
 
 1. Press NVDA + N to open the NVDA menu.
 2. Choose the "Preferences" submenu.
 3. Choose the "Input gestures" menu item.
 4. Type "voice profile" into the "Filter by" edit field.
-5. In the tree, under the "Miscellaneous" category, navigate to the "Switches to the next voice profile", "Switches to the previous voice profile" or "Shows the dialog for selecting a voice profile" item depending on which shortcut you want to change.
+5. In the tree, under the "Speech" category, navigate to the "Switches to the next voice profile", "Switches to the previous voice profile" or "Shows the dialog for selecting a voice profile" item depending on which shortcut you want to change.
 6. Activate the "Add" button, then press the desired keyboard shortcut, and confirm with Enter.
 7. Confirm the change using the "OK" button.
 

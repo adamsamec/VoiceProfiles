@@ -24,7 +24,7 @@ Chcete-li upravit existující hlasový profil, například změnit jeho hlasov�
 
 ## Přepínání na následující nebo předchozí hlasový profil pomocí zkratek
 
-Řekněme, že mluvíte česky a anglicky. Pak si můžete v nastavení doplňku Voice Profiles přidat dva hlasové profily, jak bylo popsáno výše, jeden používající český a druhý anglický hlas. Poté se můžete kdykoliv přepínat mezi těmito dvěma hlasovými profily pomocí jednoduché a pohodlné klávesové zkratky NVDA + Control + L místo toho, abyste museli pracně používat kruh nastavení hlasového výstupu nebo dialog nastavení hlasového výstupu. Jestliže máte přednastavené více než dva hlasové profily, tak se může hodit také klávesová zkratka NVDA + Control + Shift + L pro přepínání na předchozí hlasový profil.
+Řekněme, že mluvíte česky a anglicky. Pak si můžete v nastavení doplňku Voice Profiles přidat dva hlasové profily, jak bylo popsáno výše, jeden používající český a druhý anglický hlas. Poté se můžete kdykoliv přepínat mezi těmito dvěma hlasovými profily pomocí jednoduché a pohodlné klávesové zkratky NVDA + Alt + P místo toho, abyste museli pracně používat kruh nastavení hlasového výstupu nebo dialog nastavení hlasového výstupu. Jestliže máte přednastavené více než dva hlasové profily, tak se může hodit také klávesová zkratka NVDA + Alt + Shift + P pro přepínání na předchozí hlasový profil.
 
 ## Výběr hlasového profilu pomocí dialogu
 
@@ -49,13 +49,13 @@ Chcete-li nastavit určitou aplikaci tak, aby si pamatovala v ní naposledy pou�
 
 ## Změna klávesových zkratek doplňku Voice Profiles
 
-Následujícím způsobem lze výchozí klávesové zkratky NVDA + Control + L a NVDA + Control + Shift + L pro přepínání na následující, respektive předchozí hlasový profil, jakož i zkratku NVDA + alt + V pro zobrazení dialogu pro výběr hlasového profilu, případně změnit na jiné vámi více vyhovující zkratky:
+Následujícím způsobem lze výchozí klávesové zkratky NVDA + Alt + P a NVDA + Alt + Shift + P pro přepínání na následující, respektive předchozí hlasový profil, jakož i zkratku NVDA + alt + V pro zobrazení dialogu pro výběr hlasového profilu, případně změnit na jiné vámi více vyhovující zkratky:
 
 1. Stisknutím kláves NVDA + N otevřete nabídku NVDA.
 2. Zvolte podnabídku "Možnosti".
 3. Vyberte položku "Klávesové příkazy".
 4. Do editačního pole "Filtrovat podle" zadejte "profil".
-5. Ve stromovém zobrazení v kategorii "Různé" přejděte na položku "Přepne na následující hlasový profil", "Přepne na předchozí hlasový profil" nebo "Zobrazí dialog pro výběr hlasového profilu" podle toho, kterou zkratku chcete změnit.
+5. Ve stromovém zobrazení v kategorii "Řeč" přejděte na položku "Přepne na následující hlasový profil", "Přepne na předchozí hlasový profil" nebo "Zobrazí dialog pro výběr hlasového profilu" podle toho, kterou zkratku chcete změnit.
 6. Aktivujte tlačítko "Přidat", poté stiskněte požadovanou klávesovou zkratku a potvrďte klávesou Enter.
 7. Přidání zkratky potvrďte tlačítkem "OK".
 

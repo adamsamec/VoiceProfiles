@@ -3,6 +3,7 @@
 
 import addonHandler
 import globalPluginHandler
+from globalCommands import SCRCAT_SPEECH
 import scriptHandler
 import config
 import gui
@@ -14,6 +15,8 @@ addonHandler.initTranslation()
 
 class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
+	scriptCategory = SCRCAT_SPEECH
+
 	def __init__(self):
 		super(GlobalPlugin, self).__init__()
 
@@ -23,6 +26,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 	def terminate(self):
 		self.app.terminate()
+		config.post_configProfileSwitch.unregister(self.app.handleProfileSwitch)
 
 	def __terminate__(self):
 		self.terminate()
@@ -30,7 +34,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		gui.settingsDialogs.NVDASettingsDialog.categoryClasses.remove(OptionsPanel)
 
 	@scriptHandler.script(
-		gesture="kb:NVDA+Control+L",
+		gesture="kb:NVDA+Alt+P",
 		# Translators: Switch to the next voice profile gesture description for the Input gestures settings dialog
 		description=_("Switches to the next voice profile"),
 	)
@@ -38,7 +42,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		self.app.switchToNextVoiceProfile()
 
 	@scriptHandler.script(
-		gesture="kb:NVDA+Control+Shift+L",
+		gesture="kb:NVDA+Alt+Shift+P",
 		# Translators: Switch to the previous voice profile gesture description for the Input gestures settings dialog
 		description=_("Switches to the previous voice profile"),
 	)
