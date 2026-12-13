@@ -433,10 +433,11 @@ class VoiceProfiles:
 		if newVoiceProfile["synthId"] != SilenceSynthDriver.name:
 			synth.voice = newVoiceProfile["voiceId"]
 			for param in consts.SAVED_PARAMS:
-				if param in newVoiceProfile:
-					setattr(synth, param, newVoiceProfile[param])
-				else:
-					setattr(synth, param, consts.DEFAULT_PARAMS_VALUES[param])
+				if hasattr(synth, param):
+					if param in newVoiceProfile:
+						setattr(synth, param, newVoiceProfile[param])
+					else:
+						setattr(synth, param, consts.DEFAULT_PARAMS_VALUES[param])
 			if synth != None:
 				synth.saveSettings()
 		if announceChange and newVoiceProfile["synthId"] != SilenceSynthDriver.name:

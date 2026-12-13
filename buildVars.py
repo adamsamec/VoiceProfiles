@@ -25,7 +25,7 @@ addon_info = {
 	# Translators: Long description to be shown for this add-on on add-on information from add-ons manager
 	"addon_description": _("""Allows creation of voice profiles and easy switching between them."""),
 	# version
-	"addon_version": "1.1.0",
+	"addon_version": "1.1.1",
 	# Author(s)
 	"addon_author": "Adam Samec <adam.samec@gmail.com>",
 	# URL for the add-on documentation support
