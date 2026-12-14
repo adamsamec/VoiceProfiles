@@ -340,6 +340,12 @@ class EditVoiceProfileDialog(wx.Dialog):
 		self.voicesComboBox.SetItems(comboBoxItems)
 		self.voicesComboBox.Select(0)
 
+	def setProfileNameTextBoxToDefault(self):
+		synthId = self.synthsIds[self.synthsComboBox.GetSelection()]
+		voiceId = self.voicesIds[self.voicesComboBox.GetSelection()]
+		profileName = self.app.getDefaultProfileName(synthId, voiceId)
+		self.profileNameTextField.SetValue(profileName)
+
 	def charHook(self, event):
 		key = event.GetKeyCode()
 		if key == wx.WXK_ESCAPE:

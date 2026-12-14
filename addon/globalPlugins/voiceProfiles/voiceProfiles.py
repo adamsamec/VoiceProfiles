@@ -330,8 +330,6 @@ class VoiceProfiles:
 	def getDefaultProfileName(self, synthId, voiceId):
 		synthName = self.getSynthNameById(synthId)
 		voiceName = self.getVoiceNameById(synthId, voiceId)
-		print("testing")
-		print(synthName)
 		print(voiceName)
 		if synthName == None or voiceName == None:
 			# Translators: Default profile name for unknown voice
@@ -421,6 +419,7 @@ class VoiceProfiles:
 
 		newVoiceProfile = self.voiceProfiles[newIndex]
 		synth = getSynth()
+		self.preventVoiceProfilesUpdate = True
 
 		if newVoiceProfile["synthId"] == SilenceSynthDriver.name:
 			if synth != None:
@@ -440,6 +439,7 @@ class VoiceProfiles:
 						setattr(synth, param, consts.DEFAULT_PARAMS_VALUES[param])
 			if synth != None:
 				synth.saveSettings()
+		self.preventVoiceProfilesUpdate = False
 		if announceChange and newVoiceProfile["synthId"] != SilenceSynthDriver.name:
 			ui.message(newVoiceProfile["name"])
 		return newIndex
