@@ -316,9 +316,6 @@ class VoiceProfiles:
 	def addMissingProfileNames(self):
 		for voiceProfile in self.voiceProfiles:
 			if not "name" in voiceProfile:
-				print("tester")
-				print(voiceProfile["synthId"])
-				print(voiceProfile["voiceId"])
 				voiceProfile["name"] = self.getDefaultProfileName(voiceProfile["synthId"], voiceProfile["voiceId"])
 
 	def getVoiceProfiles(self):
@@ -330,7 +327,6 @@ class VoiceProfiles:
 	def getDefaultProfileName(self, synthId, voiceId):
 		synthName = self.getSynthNameById(synthId)
 		voiceName = self.getVoiceNameById(synthId, voiceId)
-		print(voiceName)
 		if synthName == None or voiceName == None:
 			# Translators: Default profile name for unknown voice
 			profileName = _("Unknown")
