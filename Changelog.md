@@ -1,5 +1,8 @@
 # Voice Profiles - Changelog
 
+## Version 1.2.1
+* Fixed inconsistent switching of voice profiles.
+
 ## Version 1.1.1
 * Fixed distorted voice sound caused by setting voice param which does not exist for the synthesizer.
 
